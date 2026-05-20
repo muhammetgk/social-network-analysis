@@ -1,0 +1,217 @@
+EGO AĞI 348 - GELİŞMİŞ ETKİ ANALİZİ RAPORU
+=======================================
+
+ÖZET
+----
+Ağ: 224 düğüm, 3192 kenar
+Topluluk sayısı: 9
+
+KULLANILAN MERKEZİLİK ÖLÇÜLERİ
+----------------------------
+1. Temel Merkezilik Ölçüleri:
+   - Derece Merkeziliği (Degree Centrality) - Freeman (1979)
+   - Yakınlık Merkeziliği (Closeness Centrality) - Sabidussi (1966)
+   - Arasındalık Merkeziliği (Betweenness Centrality) - Freeman (1977)
+   - Özvektör Merkeziliği (Eigenvector Centrality) - Bonacich (1987)
+   - Sayfa Değeri (PageRank) - Brin & Page (1998)
+
+2. Gelişmiş Merkezilik Ölçüleri:
+   - Katz Merkeziliği (Katz Centrality) - Katz (1953)
+   - Alt Graf Merkeziliği (Subgraph Centrality) - Estrada & Rodriguez-Velazquez (2005)
+   - Bilgi Merkeziliği (Information Centrality) - Stephenson & Zelen (1989)
+   - K-Core Merkeziliği (K-Core Decomposition) - Seidman (1983)
+
+ETKİ SKORU HESAPLAMA YAKLAŞIMLARI
+--------------------------------
+1. Ağırlıklı Toplam Yaklaşımları:
+   - Eşit Ağırlıklı Toplam: Tüm merkezilik ölçülerine eşit ağırlık verme
+   - Dengesiz Ağırlıklı Toplam: Borgatti (2006) önerilerine göre ağırlıklandırma
+   - Gelişmiş Ağırlıklı Toplam: Chen et al. (2012) yaklaşımıyla ileri ölçümlerin dahil edilmesi
+
+2. Faktör Analizi Yaklaşımı (K-Means ile Yaklaşım):
+   - Valente et al. (2008) önerilerine dayalı, benzer merkezilik profillerine sahip
+     düğümleri kümeleyerek etki skorlarını değerlendirme
+
+EN ETKİLİ 20 DÜĞÜM (GELİŞMİŞ ETKİ SKORU)
+-------------------------------------
+413. Düğüm 441: Etki Skoru = 0.7938, Topluluk = 7
+377. Düğüm 510: Etki Skoru = 0.7906, Topluluk = 1
+564. Düğüm 384: Etki Skoru = 0.7467, Topluluk = 5
+374. Düğüm 520: Etki Skoru = 0.7214, Topluluk = 0
+476. Düğüm 533: Etki Skoru = 0.7067, Topluluk = 1
+429. Düğüm 563: Etki Skoru = 0.6667, Topluluk = 4
+498. Düğüm 430: Etki Skoru = 0.6594, Topluluk = 0
+461. Düğüm 511: Etki Skoru = 0.6118, Topluluk = 2
+432. Düğüm 444: Etki Skoru = 0.6041, Topluluk = 3
+562. Düğüm 356: Etki Skoru = 0.6026, Topluluk = 6
+501. Düğüm 357: Etki Skoru = 0.5964, Topluluk = 4
+514. Düğüm 459: Etki Skoru = 0.5932, Topluluk = 4
+518. Düğüm 481: Etki Skoru = 0.5915, Topluluk = 1
+554. Düğüm 535: Etki Skoru = 0.5890, Topluluk = 3
+526. Düğüm 389: Etki Skoru = 0.5839, Topluluk = 4
+560. Düğüm 485: Etki Skoru = 0.5821, Topluluk = 4
+484. Düğüm 354: Etki Skoru = 0.5817, Topluluk = 1
+466. Düğüm 445: Etki Skoru = 0.5624, Topluluk = 3
+508. Düğüm 466: Etki Skoru = 0.5559, Topluluk = 1
+507. Düğüm 369: Etki Skoru = 0.5542, Topluluk = 4
+
+HER TOPLULUĞUN EN ETKİLİ ÜYELERİ
+------------------------------
+Topluluk 0 (54 üye)
+- En etkili üye: Düğüm 520
+- Etki skoru: 0.7214
+- Derece merkeziliği: 0.7857
+- Arasındalık merkeziliği: 0.5944
+
+Topluluk 1 (54 üye)
+- En etkili üye: Düğüm 510
+- Etki skoru: 0.7906
+- Derece merkeziliği: 1.0000
+- Arasındalık merkeziliği: 0.4803
+
+Topluluk 2 (29 üye)
+- En etkili üye: Düğüm 511
+- Etki skoru: 0.6118
+- Derece merkeziliği: 0.6531
+- Arasındalık merkeziliği: 0.4671
+
+Topluluk 3 (22 üye)
+- En etkili üye: Düğüm 444
+- Etki skoru: 0.6041
+- Derece merkeziliği: 0.6531
+- Arasındalık merkeziliği: 0.3577
+
+Topluluk 4 (24 üye)
+- En etkili üye: Düğüm 563
+- Etki skoru: 0.6667
+- Derece merkeziliği: 0.7245
+- Arasındalık merkeziliği: 0.4622
+
+Topluluk 5 (13 üye)
+- En etkili üye: Düğüm 384
+- Etki skoru: 0.7467
+- Derece merkeziliği: 0.7245
+- Arasındalık merkeziliği: 1.0000
+
+Topluluk 6 (16 üye)
+- En etkili üye: Düğüm 356
+- Etki skoru: 0.6026
+- Derece merkeziliği: 0.7347
+- Arasındalık merkeziliği: 0.1506
+
+Topluluk 7 (10 üye)
+- En etkili üye: Düğüm 441
+- Etki skoru: 0.7938
+- Derece merkeziliği: 0.8878
+- Arasındalık merkeziliği: 0.7810
+
+Topluluk 8 (2 üye)
+- En etkili üye: Düğüm 383
+- Etki skoru: 0.1450
+- Derece merkeziliği: 0.0204
+- Arasındalık merkeziliği: 0.0000
+
+MERKEZİLİK ÖLÇÜLERİNİN ARTILARI VE EKSİLERİ
+------------------------------------------
+1. Derece Merkeziliği (Degree Centrality)
+   Artılar: Basit ve sezgisel, hesaplaması kolay, doğrudan etki potansiyelini gösterir
+   Eksiler: Sadece doğrudan bağlantıları dikkate alır, ağın global yapısını yansıtmaz
+   Referans: Freeman, L.C. (1979). Centrality in social networks: Conceptual clarification. Social Networks, 1(3), 215-239.
+
+2. Yakınlık Merkeziliği (Closeness Centrality)
+   Artılar: Bilgiye erişim hızını gösterir, ağdaki konumun erişilebilirliğini ölçer
+   Eksiler: Bağlantısız ağlarda sorunlu, büyük ağlarda hesaplaması zor olabilir
+   Referans: Sabidussi, G. (1966). The centrality index of a graph. Psychometrika, 31(4), 581-603.
+
+3. Arasındalık Merkeziliği (Betweenness Centrality)
+   Artılar: Bilgi akışı kontrolünü gösterir, köprü konumundaki düğümleri belirler
+   Eksiler: Hesaplama maliyeti yüksek, ağın yapısına çok duyarlı
+   Referans: Freeman, L.C. (1977). A set of measures of centrality based on betweenness. Sociometry, 40(1), 35-41.
+
+4. Özvektör Merkeziliği (Eigenvector Centrality)
+   Artılar: Önemli düğümlere bağlantıların değerini artırır, global yapıyı dikkate alır
+   Eksiler: Yönlü ağlarda sorunlar çıkabilir, düğüm çeşitliliğini azaltabilir
+   Referans: Bonacich, P. (1987). Power and centrality: A family of measures. American Journal of Sociology, 92(5), 1170-1182.
+
+5. Sayfa Değeri (PageRank)
+   Artılar: İleri düzey global etki potansiyelini ölçer, ölçeklenebilir
+   Eksiler: Parametre seçimi sonuçları etkileyebilir, yorumlanması daha karmaşık
+   Referans: Brin, S., & Page, L. (1998). The anatomy of a large-scale hypertextual web search engine. Computer Networks and ISDN Systems, 30(1-7), 107-117.
+
+6. Katz Merkeziliği (Katz Centrality)
+   Artılar: Tüm yol uzunluklarını dikkate alır, global ağ etkisini ölçer
+   Eksiler: Parametre ayarı gerektirir, hesaplama maliyeti yüksek
+   Referans: Katz, L. (1953). A new status index derived from sociometric analysis. Psychometrika, 18(1), 39-43.
+
+7. Alt Graf Merkeziliği (Subgraph Centrality)
+   Artılar: Ağdaki kümelenmeleri dikkate alır, mikro-yapıları değerlendirir
+   Eksiler: Yorumlanması zor, hesaplama maliyeti yüksek
+   Referans: Estrada, E., & Rodriguez-Velazquez, J.A. (2005). Subgraph centrality in complex networks. Physical Review E, 71(5), 056103.
+
+8. Bilgi Merkeziliği (Information Centrality)
+   Artılar: Bilgi akışına odaklanır, alternatif yolları dikkate alır
+   Eksiler: Hesaplama karmaşıklığı yüksek, büyük ağlarda uygulaması zor
+   Referans: Stephenson, K., & Zelen, M. (1989). Rethinking centrality: Methods and examples. Social Networks, 11(1), 1-37.
+
+9. K-Core Merkeziliği (K-Core Decomposition)
+   Artılar: Ağın katmanlı yapısını ortaya çıkarır, sağlam alt grupları belirler
+   Eksiler: Sadece derece bazlı filtreleme yapar, global yapıyı tam yansıtmaz
+   Referans: Seidman, S.B. (1983). Network structure and minimum degree. Social Networks, 5(3), 269-287.
+
+ETKİ SKORU HESAPLAMA YAKLAŞIMLARININ ARTILARI VE EKSİLERİ
+------------------------------------------------------
+1. Eşit Ağırlıklı Toplam
+   Artılar: Basit ve anlaşılabilir, ön yargı içermez
+   Eksiler: Farklı merkezilik ölçülerinin göreceli önemini dikkate almaz
+   Referans: Kempe, D., Kleinberg, J., & Tardos, É. (2003). Maximizing the spread of influence through a social network. In Proceedings of the ninth ACM SIGKDD (pp. 137-146).
+
+2. Dengesiz Ağırlıklı Toplam
+   Artılar: Farklı merkezilik ölçülerinin göreceli önemini dikkate alır
+   Eksiler: Ağırlık seçimi subjektif olabilir, ağın yapısına göre optimum değişebilir
+   Referans: Borgatti, S.P. (2006). Identifying sets of key players in a social network. Computational & Mathematical Organization Theory, 12(1), 21-34.
+
+3. Gelişmiş Ağırlıklı Toplam
+   Artılar: Daha kapsamlı ölçümler kullanır, ağın farklı yapısal özelliklerini yakalar
+   Eksiler: Hesaplama karmaşıklığı artar, ölçümlerin birbirleriyle korelasyonu olabilir
+   Referans: Chen, D., Lü, L., Shang, M.S., Zhang, Y.C., & Zhou, T. (2012). Identifying influential nodes in complex networks. Physica A: Statistical Mechanics and its Applications, 391(4), 1777-1787.
+
+4. Faktör Analizi / Kümeleme Yaklaşımı
+   Artılar: Veri odaklı yaklaşım, korelasyonlu ölçümleri birleştirir, nesnel bir etki skoru üretir
+   Eksiler: Yorumlaması daha zor, ağın yapısına daha bağımlı, hesaplama karmaşıklığı yüksek
+   Referans: Valente, T.W., Coronges, K., Lakon, C., & Costenbader, E. (2008). How correlated are network centrality measures? Connections, 28(1), 16-26.
+
+SONUÇ VE ÖNERİLER
+----------------
+Bu çalışma, Facebook ego ağı 348 üzerinde kapsamlı bir etki analizi gerçekleştirmiştir.
+
+1. Ağdaki en etkili aktör Düğüm 441'dir. Bu kullanıcı, başta derece merkeziliği ve arasındalık merkeziliği olmak üzere tüm merkezilik ölçülerinde yüksek değerler göstermektedir.
+
+2. Her topluluğun kendi etki liderleri vardır. Bu liderler, topluluklarında bilgi yayılımı, davranış değişimi ve etki oluşturma açısından kritik role sahiptir. Topluluk liderleri arasında en etkili olanlar, aynı zamanda ağın genelinde de üst sıralarda yer almaktadır.
+
+3. Etki skoru dağılımı nispeten dengeli olup, etki ağ içinde daha geniş bir kullanıcı grubu arasında dağılmıştır. Bu, büyük bir grup üzerinden daha geniş bir etki kampanyası planlanması gerektiğini gösterir.
+
+4. Farklı etki skoru hesaplama yaklaşımları benzer sonuçlar üretmiştir, ancak gelişmiş merkezilik ölçülerini içeren yaklaşım daha kapsamlı ve detaylı bir etki analizi sağlamaktadır. Chen et al. (2012) yaklaşımına dayalı gelişmiş ağırlıklı toplam yaklaşımı, en zengin ve anlamlı etki skoru ölçümünü sağlamaktadır.
+
+PRATİK UYGULAMA ÖNERİLERİ
+------------------------
+1. Bilgi Yayılımı Optimizasyonu: Maksimum bilgi yayılımı için, her toplulukta en yüksek etki skoruna sahip kullanıcıları hedefleyin. Özellikle Düğüm 441, 510, 384 gibi ağın genelinde etkili kullanıcılar, bilgi yayılımını başlatmak için ideal adaylardır.
+
+2. Topluluk Temelli Yaklaşım: Farklı topluluklara ulaşmak için, her topluluğun kendi etki liderini (Topluluk 0: Düğüm 520, Topluluk 1: Düğüm 510, Topluluk 2: Düğüm 511, Topluluk 3: Düğüm 444, Topluluk 4: Düğüm 563, Topluluk 5: Düğüm 384, Topluluk 6: Düğüm 356, Topluluk 7: Düğüm 441, Topluluk 8: Düğüm 383) hedeflemek daha etkili olacaktır. Bu, ağın bölümlenmiş yapısında daha dengeli bir etki oluşturacaktır.
+
+3. Stratejik Köprü Kullanımı: Arasındalık merkeziliği yüksek düğümler (özellikle Düğüm 384, 433, 441), farklı topluluklar arasında bilgi köprüsü görevi görür. Bu kullanıcılar, farklı topluluklar arasında etkileşimi artırmak veya bilginin izole topluluklara ulaşmasını sağlamak için stratejik öneme sahiptir.
+
+4. Direnç Analizi: Ağın yapısını değiştirmek veya bilgi akışını engellemek için, yüksek k-core değerine sahip düğümleri hedeflemek daha etkili olabilir. Bu düğümler ağın en sağlam alt yapısını oluşturur ve çıkarılmaları ağ performansını ciddi şekilde etkileyebilir.
+
+LİTERATÜR REFERANSLARI
+-------------------
+1. Freeman, L.C. (1979). Centrality in social networks: Conceptual clarification. Social Networks, 1(3), 215-239.
+2. Borgatti, S.P. (2006). Identifying sets of key players in a social network. Computational & Mathematical Organization Theory, 12(1), 21-34.
+3. Chen, D., Lü, L., Shang, M.S., Zhang, Y.C., & Zhou, T. (2012). Identifying influential nodes in complex networks. Physica A: Statistical Mechanics and its Applications, 391(4), 1777-1787.
+4. Katz, L. (1953). A new status index derived from sociometric analysis. Psychometrika, 18(1), 39-43.
+5. Bonacich, P. (1987). Power and centrality: A family of measures. American Journal of Sociology, 92(5), 1170-1182.
+6. Estrada, E., & Rodriguez-Velazquez, J.A. (2005). Subgraph centrality in complex networks. Physical Review E, 71(5), 056103.
+7. Stephenson, K., & Zelen, M. (1989). Rethinking centrality: Methods and examples. Social Networks, 11(1), 1-37.
+8. Seidman, S.B. (1983). Network structure and minimum degree. Social Networks, 5(3), 269-287.
+9. Valente, T.W., Coronges, K., Lakon, C., & Costenbader, E. (2008). How correlated are network centrality measures? Connections, 28(1), 16-26.
+10. Kempe, D., Kleinberg, J., & Tardos, É. (2003). Maximizing the spread of influence through a social network. In Proceedings of the ninth ACM SIGKDD (pp. 137-146).
+11. Blondel, V.D., Guillaume, J.L., Lambiotte, R., & Lefebvre, E. (2008). Fast unfolding of communities in large networks. Journal of Statistical Mechanics: Theory and Experiment, 2008(10), P10008.
